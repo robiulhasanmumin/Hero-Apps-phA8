@@ -7,7 +7,9 @@ const Root = () => {
   return (
     <div className='max-w-7xl mx-auto'>
       <NavBar></NavBar>
-      <Outlet></Outlet>
+      <div className='bg-gray-100'>
+              <Outlet></Outlet>
+      </div>
       <Footer></Footer>
     </div>
   )

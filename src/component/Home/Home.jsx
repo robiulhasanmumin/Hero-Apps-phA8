@@ -1,12 +1,14 @@
 import React from 'react'
 import Banner from '../Banner/Banner'
 import Apps from '../Apps/Apps'
+import { useLoaderData } from 'react-router'
 
 const Home = () => {
+  const appsData = useLoaderData()
   return (
     <div>
       <Banner></Banner>
-      <Apps></Apps>
+      <Apps appsData={appsData}></Apps>
     </div>
   )
 }

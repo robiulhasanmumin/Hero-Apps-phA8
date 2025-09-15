@@ -5,7 +5,7 @@ import hero from "../../assets/hero.png"
 
 const Banner = () => {
   return (
-    <div className='mt-14'>
+    <div className='pt-14'>
       <h1 className='md:text-[72px] text-4xl text-center font-bold md:leading-20'>We Build <br /><span className='font-bold bg-gradient-to-br from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent'>Productive</span> Apps</h1>
       <p className='text-center text-[#627382] my-5'>At HERO.IO , we craft innovative apps designed to make everyday life simpler, smarter, and more exciting. <br /> Our goal is to turn your ideas into digital experiences that truly make an impact.</p>
 
