@@ -7,8 +7,8 @@ import { Link } from 'react-router';
 const App = ({app}) => {
   const {id,image,title,ratingAvg,downloads} = app;
   return (
-    <Link>
-    
+    <Link to={`/appDetails/${id}`}>
+
           <div className='bg-white rounded-lg p-4 shadow-sm'>
       <img src={image} className='w-full rounded-lg' alt="" />
       <p className='text-[20px] font-semibold mt-2'>{title}</p>

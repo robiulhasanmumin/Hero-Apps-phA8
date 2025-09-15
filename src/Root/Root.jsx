@@ -2,13 +2,15 @@ import React from 'react'
 import NavBar from '../component/Navbar/NavBar'
 import { Outlet } from 'react-router'
 import Footer from '../component/Footer/Footer'
+import ScrollTop from '../component/ScrolTop/ScrollTop'
 
 const Root = () => {
   return (
     <div className='max-w-7xl mx-auto'>
       <NavBar></NavBar>
       <div className='bg-gray-100'>
-              <Outlet></Outlet>
+        <ScrollTop></ScrollTop>
+        <Outlet></Outlet>
       </div>
       <Footer></Footer>
     </div>
