@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "image": "../src/assets/demo-app(1).png",
+    "image": "https://i.ibb.co.com/k2GL5y8d/demo-app-1.webp",
     "title": "Facebook",
     "companyName": "Meta",
     "description": "Facebook is a social networking platform that allows you to connect with friends and family, share posts, videos, and photos, join groups, and follow pages of your interest. Stay updated with the latest news and trends.",
@@ -19,7 +19,7 @@
   },
   {
     "id": 2,
-    "image": "../src/assets/demo-app(2).png",
+    "image": "https://i.ibb.co.com/PvZVsYkz/demo-app-2.webp",
     "title": "YouTube",
     "companyName": "Google",
     "description": "YouTube is a video-sharing platform where you can watch, like, share, comment, and upload your own videos. Discover trending content, subscribe to channels, and enjoy personalized recommendations.",
@@ -37,7 +37,7 @@
   },
   {
     "id": 3,
-    "image": "../src/assets/demo-app(3).png",
+    "image": "https://i.ibb.co.com/qYB4Rqmw/demo-app-3.webp",
     "title": "TikTok",
     "companyName": "ByteDance",
     "description": "TikTok is a short-video platform that allows users to create, share, and discover short videos with music, filters, and effects. Engage with a global community and enjoy trending content daily.",
@@ -55,7 +55,7 @@
   },
   {
     "id": 4,
-    "image": "../src/assets/demo-app(4).png",
+    "image": "https://i.ibb.co.com/fdm8wt24/demo-app-4.webp",
     "title": "Instagram",
     "companyName": "Meta",
     "description": "Instagram is a photo and video sharing social networking service where you can post images and videos, follow friends and celebrities, watch stories, and explore creative content.",
@@ -73,7 +73,7 @@
   },
   {
     "id": 5,
-    "image": "../src/assets/demo-app(5).png",
+    "image": "https://i.ibb.co.com/qM48pdXB/demo-app-5.webp",
     "title": "WhatsApp",
     "companyName": "Meta",
     "description": "WhatsApp is a messaging app that allows you to send text messages, voice messages, photos, videos, and documents. Make voice and video calls, and stay connected with friends and family globally.",
@@ -91,7 +91,7 @@
   },
   {
     "id": 6,
-    "image": "../src/assets/demo-app(6).png",
+    "image": "https://i.ibb.co.com/yn0J8hBs/demo-app-6.webp",
     "title": "Snapchat",
     "companyName": "Snap Inc.",
     "description": "Snapchat is a multimedia messaging app where you can send photos and videos that disappear after being viewed. Enjoy fun filters, lenses, stories, and discover content from around the world.",
@@ -109,7 +109,7 @@
   },
   {
     "id": 7,
-    "image": "../src/assets/demo-app(1).png",
+    "image": "https://i.ibb.co.com/k2GL5y8d/demo-app-1.webp",
     "title": "Twitter",
     "companyName": "Twitter, Inc.",
     "description": "Twitter is a social networking service where you can post and interact with messages known as tweets. Follow friends, celebrities, and news channels to stay updated with real-time information.",
@@ -127,7 +127,7 @@
   },
   {
     "id": 8,
-    "image": "../src/assets/demo-app(2).png",
+    "image": "https://i.ibb.co.com/PvZVsYkz/demo-app-2.webp",
     "title": "Telegram",
     "companyName": "Telegram FZ-LLC",
     "description": "Telegram is a messaging app focusing on speed and security. Send messages, photos, videos, and files of any type. Create groups for up to 200,000 people or channels for broadcasting to unlimited audiences.",
@@ -145,7 +145,7 @@
   },
   {
     "id": 9,
-    "image": "../src/assets/demo-app(3).png",
+    "image": "https://i.ibb.co.com/qYB4Rqmw/demo-app-3.webp",
     "title": "Spotify",
     "companyName": "Spotify Ltd.",
     "description": "Spotify is a digital music service that gives you access to millions of songs and podcasts. Discover, stream, and share music playlists, and enjoy personalized recommendations.",
@@ -163,7 +163,7 @@
   },
   {
     "id": 10,
-    "image": "../src/assets/demo-app(4).png",
+    "image": "https://i.ibb.co.com/fdm8wt24/demo-app-4.webp",
     "title": "Netflix",
     "companyName": "Netflix, Inc.",
     "description": "Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries, and more on thousands of internet-connected devices.",
@@ -181,7 +181,7 @@
   },
   {
     "id": 11,
-    "image": "../src/assets/demo-app(5).png",
+    "image": "https://i.ibb.co.com/qM48pdXB/demo-app-5.webp",
     "title": "LinkedIn",
     "companyName": "Microsoft",
     "description": "LinkedIn is a professional networking platform where you can connect with colleagues, search for jobs, share professional updates, and follow companies and industry news.",
@@ -199,7 +199,7 @@
   },
   {
     "id": 12,
-    "image": "../src/assets/demo-app(6).png",
+    "image": "https://i.ibb.co.com/yn0J8hBs/demo-app-6.webp",
     "title": "Pinterest",
     "companyName": "Pinterest, Inc.",
     "description": "Pinterest is a visual discovery engine for finding ideas like recipes, home and style inspiration, and more. Create boards, save pins, and explore trending topics.",
@@ -217,7 +217,7 @@
   },
   {
     "id": 13,
-    "image": "../src/assets/demo-app(1).png",
+    "image": "https://i.ibb.co.com/k2GL5y8d/demo-app-1.webp",
     "title": "Zoom",
     "companyName": "Zoom Video Communications",
     "description": "Zoom is a video conferencing platform that allows online meetings, webinars, and group messaging. Connect with people worldwide for work, education, or personal purposes.",
@@ -235,7 +235,7 @@
   },
   {
     "id": 14,
-    "image": "../src/assets/demo-app(2).png",
+    "image": "https://i.ibb.co.com/fdm8wt24/demo-app-4.webp",
     "title": "Reddit",
     "companyName": "Reddit, Inc.",
     "description": "Reddit is a network of communities where people can dive into their interests, hobbies, and passions. Discover content, ask questions, and engage with millions of users worldwide.",
@@ -253,7 +253,7 @@
   },
   {
     "id": 15,
-    "image": "../src/assets/demo-app(3).png",
+    "image": "https://i.ibb.co.com/qYB4Rqmw/demo-app-3.webp",
     "title": "Spotify Lite",
     "companyName": "Spotify Ltd.",
     "description": "Spotify Lite is a smaller version of Spotify that uses less storage and data. Stream your favorite music, create playlists, and enjoy a lightweight music experience on any device.",
