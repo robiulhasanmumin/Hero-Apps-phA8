@@ -1,4 +1,4 @@
-import React, { Suspense, useState } from "react";
+import React, { Suspense, useEffect, useState } from "react";
 import { Link, useLoaderData, useNavigate } from "react-router";
 import AllApp from "./AllApp";
 import page404 from "../../assets/App-Error.png";
@@ -8,10 +8,19 @@ const AllApps = () => {
   const navigate = useNavigate();
   const [search, setSearch] = useState("");
   const [loading, setloading] = useState(false);
+  const [allLoading, setAllLoading] = useState(true);
 
   const filterApps = appData.filter((app) =>
     app.title.toLowerCase().includes(search.toLowerCase())
   );
+
+useEffect(()=>{
+   const timer=setTimeout(()=>{
+    setAllLoading(false)
+   },[500])
+   return ()=>clearTimeout(timer)
+
+},[appData])
 
   const handleSearch = (e) => {
     setSearch(e.target.value);
@@ -22,7 +31,14 @@ const AllApps = () => {
   };
 
   return (
-    <div className="py-16">
+    <div>
+      {
+        allLoading ?
+        <div className='h-[400px] flex justify-center items-center'>
+                  <p className='text-4xl text-gray-500'>Loading...</p>
+        </div>
+        :
+            <div className="py-16">
       <h2 className="text-4xl text-center font-bold">Our All Applications</h2>
       <p className="text-gray-400 text-center mt-3">
         Explore All Apps on the Market developed by us. We code for Millions
@@ -79,12 +95,16 @@ const AllApps = () => {
         <div className="flex justify-center mt-8">
         <Link
           to="/apps"
+          onClick={()=>navigate(0)}
           className="btn bg-gradient-to-br from-[#632EE3] to-[#9F62F2] text-white">
-          <button onClick={()=>navigate(0)}>Go Back</button>
+          <button >Go Back</button>
         </Link>
       </div>
         </div>
       )}
+    </div>
+
+      }
     </div>
   );
 };

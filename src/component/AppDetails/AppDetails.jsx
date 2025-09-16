@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { useLoaderData, useParams } from "react-router";
 import download from "../../assets/icon-downloads.png";
 import rating from "../../assets/icon-ratings.png";
@@ -14,9 +14,11 @@ import {
   ResponsiveContainer,
 } from "recharts";
 import Swal from "sweetalert2";
+import { addData, getData } from "../../utilities/addToDB";
 
 const AppDetails = () => {
   const [install, setInstall] = useState(false)
+  const [loading, setloading] = useState(true)
   const appData = useLoaderData();
   const { id } = useParams();
   const appId = parseInt(id);
@@ -34,8 +36,24 @@ const AppDetails = () => {
   } = singleApp;
 
 
-  const handleInstall = ()=>{
-     setInstall(true)
+  useEffect(()=>{
+    const timer = setTimeout(()=>{
+
+          const installedApp = getData()
+    if(installedApp.includes(appId)){
+      setInstall(true)
+    }
+
+    setloading(false)
+
+    },[500])
+    return ()=> clearTimeout(timer)
+  },[appId])
+
+
+  const handleInstall = (id)=>{
+    addData(parseInt(id))
+    setInstall(true)
      Swal.fire({
       title: "Installed!",
       icon: "success"
@@ -43,7 +61,14 @@ const AppDetails = () => {
   }
 
   return (
-    <div className="md:px-16 px-6 py-10">
+    <div>
+      {
+        loading ?
+        <div className='h-[400px] flex justify-center items-center'>
+                  <p className='text-4xl text-gray-500 '>Loading...</p>
+        </div>
+        :
+            <div className="md:px-16 px-6 py-10">
       <div className="flex md:flex-row flex-col md:gap-14 gap-5 items-center ">
         <img src={image} className="rounded-lg" alt="" />
         <div>
@@ -74,7 +99,7 @@ const AppDetails = () => {
             </div>
           </div>
 
-          <button onClick={handleInstall} disabled={install} className={` text-white px-5 py-2 rounded-md mt-5 font-semibold ${install ? "bg-gray-500 cursor-not-allowed" : "bg-[#00D390]"} `}>
+          <button onClick={()=>handleInstall(appId)} disabled={install} className={` text-white px-5 py-2 rounded-md mt-5 font-semibold ${install ? "bg-gray-500 cursor-not-allowed" : "bg-[#00D390]"} `}>
 
             {
               install ? "Installed" : `Install Now (${size} MB)`
@@ -107,6 +132,9 @@ const AppDetails = () => {
    {/* des */}
       <h2 className="text-2xl font-bold mt-5 mb-2.5">Description</h2>
       <p className="text-[18px] text-gray-600">{description}</p>
+    </div>
+
+      }
     </div>
   );
 };
